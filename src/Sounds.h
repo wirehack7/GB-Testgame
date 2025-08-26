@@ -1,5 +1,5 @@
 #ifndef SOUNDS_H
-#define SOUNDS_h
+#define SOUNDS_H
 
 #include "Sound.h"
 
