@@ -67,13 +67,13 @@ void Jump(){
 }
 
 void UPDATE() {
-	if(THIS->y > 260) {
-		StopMusic;
-		performantdelay(10);
-		PlayFx(FX_HIT);
-		performantdelay(30);
-		SetState(StateGame);
-	}
+        if(THIS->y > 260) {
+                StopMusic();
+                performantdelay(10);
+                PlayFx(FX_HIT);
+                performantdelay(30);
+                SetState(StateGame);
+        }
     if(KEY_PRESSED(J_RIGHT)) {
         TranslateSprite(THIS, 1 << delta_time, 0);
         THIS->mirror = NO_MIRROR;
